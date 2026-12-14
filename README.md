@@ -1,4 +1,4 @@
-# Virtuoso for Linux
+# Corsair Virtuoso Wireless for Linux
 
 A Cinnamon tray app for the Corsair VIRTUOSO Wireless headset. Check the battery percentage without opening a window. Click the headset icon to adjust sidetone, sleep time, lighting and EQ.
 
