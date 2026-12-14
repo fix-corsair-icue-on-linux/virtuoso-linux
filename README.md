@@ -2,6 +2,8 @@
 
 A Cinnamon tray app for the Corsair VIRTUOSO Wireless headset. Check the battery percentage without opening a window. Click the headset icon to adjust sidetone, sleep time, lighting and EQ.
 
+![Corsair Virtuoso settings showing battery, equalizer, sidetone, lighting and standby controls](docs/virtuoso.png)
+
 **Hardware tested** — Corsair wireless receiver `1b1c:0a44` on Linux Mint 22 with Cinnamon, ALSA and PipeWire. Check with `lsusb | grep -i 1b1c`. Keep the receiver connected to Linux, including when charging over USB. Other receivers and wired-only operation are untested.
 
 ## Install
